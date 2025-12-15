@@ -1,0 +1,7 @@
+{
+  "name": "家点菜吧",
+  "description": "A family-oriented menu planning app to manage dishes, ingredients, and chef assignments with AI suggestions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
